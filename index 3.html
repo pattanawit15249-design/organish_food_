@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GreenBite — อาหารสุขภาพออร์แกนิก</title>
+  <meta name="description" content="GreenBite: อาหารสุขภาพออร์แกนิก สด สะอาด และอร่อย ส่งตรงถึงบ้าน" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#ffffff;
+      --muted:#7a7a74;
+      --accent:#7fb77e;
+      --accent-2:#eaf5ec;
+      --max-width:1100px;
+      --radius:12px;
+      --card-radius:10px;
+      --gap:24px;
+      color-scheme: light;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Thai", "Noto Sans", sans-serif;
+      background:var(--bg);
+      color:#0b0b0b;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      padding:40px 20px;
+      display:flex;
+      justify-content:center;
+    }
+    .container{
+      width:100%;
+      max-width:var(--max-width);
+      margin:0 auto;
+    }
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:var(--gap);}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;}
+    .logo{width:46px;height:46px;border-radius:10px;background:linear-gradient(180deg,var(--accent), #5fa36b);display:flex;align-items:center;justify-content:center;color: #fff;font-weight:700;font-size:18px;box-shadow:0 4px 14px rgba(82,117,86,0.12);}
+    nav a{text-decoration:none;color:var(--muted);margin-left:18px;font-weight:600;font-size:14px;}
+    .btn-cta{background:var(--accent);color:#fff;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600;box-shadow:0 6px 18px rgba(127,183,126,0.12);}
+    .hero{display:grid;grid-template-columns: 1fr 480px;gap:32px;align-items:center;margin-bottom:48px;}
+    .hero-content h1{margin:0 0 12px 0;font-size:36px;letter-spacing:-0.4px;}
+    .hero-content p.lead{margin:0 0 22px 0;color:var(--muted);font-size:16px;}
+    .hero-ctas{display:flex;gap:12px;align-items:center;}
+    .btn-ghost{border:1px solid #e6e6e2;padding:10px 14px;border-radius:10px;text-decoration:none;color:var(--muted);background:transparent;font-weight:600;}
+    .hero-image{width:100%;height:320px;border-radius:var(--radius);overflow:hidden;background:var(--accent-2);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 30px rgba(23,30,22,0.06);}
+    .hero-image img{ width:100%; height:100%; object-fit:cover; display:block;}
+    .trust{display:flex;gap:16px;margin-top:18px;align-items:center;color:var(--muted);font-size:14px;}
+    .trust span{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;background:#fbfdfb;border-radius:10px}
+    .grid{display:grid;grid-template-columns: 1fr 420px;gap:28px;align-items:start;}
+    .testimonials{display:flex;flex-direction:column;gap:14px;}
+    .testimonial{background:#fff;border:1px solid #f0f1ee;padding:16px;border-radius:var(--card-radius);display:flex;gap:12px;align-items:flex-start;}
+    .avatar{width:56px;height:56px;border-radius:999px;background:#f6f7f5;display:flex;align-items:center;justify-content:center;font-weight:700;color:#2c6b33;flex-shrink:0;}
+    .testimonial .meta{font-weight:700;font-size:14px;margin-bottom:6px}
+    .testimonial p{margin:0;color:var(--muted);font-size:15px}
+    .card{background:#fff;border:1px solid #f0f1ee;padding:18px;border-radius:var(--card-radius);box-shadow:0 8px 30px rgba(12,16,12,0.02);}
+    form .field{display:flex;flex-direction:column;gap:8px;margin-bottom:12px;}
+    label{font-size:13px;color:var(--muted);font-weight:600}
+    input[type="text"], input[type="email"], textarea, select{padding:12px;border-radius:10px;border:1px solid #ecece8;font-size:14px;resize:vertical;outline:none;}
+    textarea{min-height:120px}
+    .submit{display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border-radius:10px;background:var(--accent);color:#fff;border:none;cursor:pointer;font-weight:700;}
+    .muted{color:var(--muted);font-size:13px}
+    footer{margin-top:40px;color:var(--muted);font-size:13px;text-align:center}
+    @media (max-width:980px){.hero{grid-template-columns:1fr;} .grid{grid-template-columns:1fr;} .hero-image{height:260px}}
+    @media (max-width:420px){body{padding:20px} .hero-content h1{font-size:28px} .logo{width:42px;height:42px}}
+  </style>
+</head>
+<body>
+  <div class="container" role="main">
+    <header>
+      <a class="brand" href="#" aria-label="GreenBite Home">
+        <div class="logo">GB</div>
+        <div>
+          <div style="font-weight:700">GreenBite</div>
+          <div style="font-size:12px;color:var(--muted)">Organic • Fresh • Healthy</div>
+        </div>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#products">สินค้า</a>
+        <a href="#testimonials">คำรับรอง</a>
+        <a href="#contact" class="btn-cta">ติดต่อเรา</a>
+      </nav>
+    </header>
+
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-content">
+        <h1 id="hero-heading">อาหารออร์แกนิก สำหรับชีวิตที่มีสุขภาพดี</h1>
+        <p class="lead">วัตถุดิบคัดพิเศษ ปลูกโดยไม่ใช้สารเคมี — สด สะอาด และรสชาติที่คุณวางใจ</p>
+        <div class="hero-ctas">
+          <a class="btn-cta" href="#products">สั่งเลย</a>
+          <a class="btn-ghost" href="#about">อ่านเพิ่มเติม</a>
+        </div>
+        <div class="trust" aria-hidden="true">
+          <span>🌱 100% ออร์แกนิก</span>
+          <span>🚚 จัดส่งทั่วประเทศ</span>
+          <span>⭐ คะแนนเฉลี่ย 4.8/5</span>
+        </div>
+      </div>
+      <div class="hero-image" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1508747703725-71912a6d3b2f?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=66f24b1d0b4b2b8b9d7f1f3696b7425f" alt="อาหารออร์แกนิก สด และสีสันน่าทาน">
+      </div>
+    </section>
+
+    <section class="grid">
+      <div>
+        <h2 id="testimonials">คำรับรองจากลูกค้า</h2>
+        <div class="testimonials" role="list">
+          <article class="testimonial" role="listitem">
+            <div class="avatar">ม.</div>
+            <div>
+              <div class="meta">คุณมิน — กรุงเทพฯ</div>
+              <p>“สั่งสลัดทุกสัปดาห์ รสชาติดีมาก ผักสดใหม่จริง ๆ รู้สึกดีต่อสุขภาพขึ้นเยอะ”</p>
+            </div>
+          </article>
+          <article class="testimonial" role="listitem">
+            <div class="avatar">ป.</div>
+            <div>
+              <div class="meta">คุณปิง — เชียงใหม่</div>
+              <p>“ชอบที่เป็นออร์แกนิกและแพ็กจิ้งดี ไม่เสียเวลาเปิดร้านต่อ”</p>
+            </div>
+          </article>
+          <article class="testimonial" role="listitem">
+            <div class="avatar">ส.</div>
+            <div>
+              <div class="meta">คุณสกาย — ภูเก็ต</div>
+              <p>“บริการจัดส่งรวดเร็วและพนักงานแนะนำเมนูได้ดีมาก”</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <aside class="card" id="contact" aria-labelledby="contact-heading">
+        <h3 id="contact-heading">ติดต่อเรา / สั่งสินค้า</h3>
+        <p class="muted">กรอกข้อมูลด้านล่างและเราจะติดต่อกลับภายใน 24 ชั่วโมง (ตัวอย่างแบบฟอร์ม)</p>
+        <form id="contactForm" onsubmit="return handleSubmit(event)" novalidate>
+          <div class="field"><label for="name">ชื่อ</label><input id="name" name="name" type="text" required placeholder="เช่น สมชาย"></div>
+          <div class="field"><label for="email">อีเมล</label><input id="email" name="email" type="email" required placeholder="name@example.com"></div>
+          <div class="field"><label for="interest">สนใจ</label><select id="interest" name="interest">
+            <option value="order">สั่งสินค้า</option>
+            <option value="delivery">สอบถามการจัดส่ง</option>
+            <option value="wholesale">ซื้อส่ง / ร้านค้า</option>
+            <option value="other">อื่น ๆ</option>
+          </select></div>
+          <div class="field"><label for="message">ข้อความ</label><textarea id="message" name="message" placeholder="รายละเอียดเพิ่มเติม (เช่น เมนูที่สนใจ, จำนวน, วันที่ต้องการ)"></textarea></div>
+          <div style="display:flex; gap:12px; align-items:center;"><button class="submit" type="submit">ส่งข้อความ</button><div id="formStatus" style="font-size:13px;color:var(--muted)"></div></div>
+        </form>
+        <div style="margin-top:14px; font-size:13px; color:var(--muted)">หรือโทร: <strong>02-123-4567</strong><br>ที่อยู่: 123 ซ.สุขภาพ ถ.สีเขียว กรุงเทพฯ</div>
+      </aside>
+    </section>
+
+    <footer>© <span id="year"></span> GreenBite — อาหารสุขภาพออร์แกนิก • All rights reserved</footer>
+  </div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function handleSubmit(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const statusEl = document.getElementById('formStatus');
+      if(!name || !email){statusEl.textContent = 'กรุณากรอกชื่อและอีเมล'; statusEl.style.color = '#d9534f'; return false;}
+      statusEl.style.color = 'var(--muted)'; statusEl.textContent = 'กำลังส่ง...';
+      setTimeout(() => {statusEl.style.color = 'green'; statusEl.textContent = 'ส่งสำเร็จ ขอบคุณที่ติดต่อเรา!'; document.getElementById('contactForm').reset();}, 900);
+      return false;
+    }
+  </script>
+</body>
+</html>
